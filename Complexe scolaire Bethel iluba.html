@@ -1,0 +1,267 @@
+<!--
+Fichier: site-bethel-iluba.html
+Description: Site web complet (single-file) pour le Complexe Scolaire BETHEL/ILUBA.
+Comment utiliser: placez ce fichier à la racine d'un repo GitHub et activez GitHub Pages (branche main / dossier root) pour l'héberger.
+Remplacez les images placeholder par vos propres images dans le dossier /assets.
+-->
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Complexe Scolaire BETHEL / ILUBA</title>
+  <meta name="description" content="Complexe Scolaire BETHEL/ILUBA — Éducation, valeurs et excellence à Bukavu" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0866C6;--muted:#6b7280;--bg:#f8fafc;--card:#ffffff}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial; background:var(--bg);color:#0f172a}
+    header{background:linear-gradient(90deg, rgba(8,102,198,0.95), rgba(6,78,162,0.95));color:white;position:sticky;top:0;z-index:50}
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.75rem}
+    .brand .logo{width:44px;height:44px;background:white;border-radius:8px;display:grid;place-items:center;color:var(--accent);font-weight:700}
+    nav ul{display:flex;gap:1rem;list-style:none;padding:0;margin:0}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+    .hero{padding:3rem 0;display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center}
+    .hero-inner{display:flex;flex-direction:column;gap:1rem}
+    .btn{background:white;color:var(--accent);padding:.6rem 1rem;border-radius:10px;text-decoration:none;font-weight:700}
+    .card{background:var(--card);border-radius:12px;padding:1.25rem;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .grid-3{display:grid;grid-template-columns:repeat(1,1fr);gap:1rem}
+    section{padding:2rem 0}
+    h1,h2,h3{margin:0}
+    h1{font-size:clamp(1.4rem,3vw,2rem)}
+    .muted{color:var(--muted)}
+    .programs{display:grid;gap:1rem}
+    .program-item{display:flex;gap:1rem;align-items:flex-start}
+    .program-item .icon{width:56px;height:56px;border-radius:10px;display:grid;place-items:center;font-weight:700;background:linear-gradient(180deg,rgba(8,102,198,0.12),transparent)}
+    footer{padding:1.5rem 0;background:transparent;border-top:1px solid rgba(15,23,42,0.05)}
+    .hero-right{display:none}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    form label{display:block;font-size:.9rem;margin-bottom:.35rem}
+    input,textarea,select{width:100%;padding:.7rem;border:1px solid #e6eef8;border-radius:8px}
+    .small{font-size:.85rem;color:var(--muted)}
+    @media(min-width:800px){
+      .hero{grid-template-columns:1fr 420px}
+      .hero-right{display:block}
+      .grid-3{grid-template-columns:repeat(3,1fr)}
+      .programs{grid-template-columns:repeat(3,1fr)}
+      .gallery img{height:140px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">BI</div>
+        <div>
+          <div style="font-weight:700">Complexe Scolaire BETHEL / ILUBA</div>
+          <div class="small">Bukavu — Excellence & Valeurs</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#programmes">Programmes</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="card">
+          <h1>Bienvenue au Complexe Scolaire <span style="color:var(--accent)">BETHEL / ILUBA</span></h1>
+          <p class="muted">Un établissement dédié à l'excellence académique, aux valeurs chrétiennes et au développement intégral de l'enfant — situé à Bukavu.</p>
+          <div style="display:flex;gap:0.6rem;margin-top:1rem">
+            <a class="btn" href="#admissions">S'inscrire</a>
+            <a style="background:transparent;border-radius:10px;padding:.6rem 1rem;color:var(--accent);text-decoration:none;font-weight:700" href="#programmes">Nos programmes</a>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1rem">
+          <div class="card">
+            <h3>Mission</h3>
+            <p class="small">Former des citoyens responsables, ancrés dans des valeurs morales fortes et aptes à contribuer au développement de la communauté.</p>
+          </div>
+          <div class="card">
+            <h3>Vision</h3>
+            <p class="small">Devenir un centre d'excellence éducative reconnu pour la qualité et l'intégrité de son enseignement.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-right card">
+        <img src="C:\Users\wisob\Desktop\complexe scolaire Bethel ILUBA\SiteWeb\Photos\Logo.png" alt="Façade de l'école" style="width:100%;height:220px;object-fit:cover;border-radius:8px;margin-bottom:1rem">
+        <h3>Infos rapides</h3>
+        <p class="small">Niveaux: Maternelle — Primaire.<br>Langues: Français, Swahili, Anglais (cours d'appui en informatique).</p>
+        <div style="margin-top:1rem">
+          <strong>Contact</strong>
+          <div class="small">Téléphone: +243 973 498 565<br>Email: info@bethel-iluba.cd</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="a-propos">
+      <div class="card">
+        <h2>À propos de nous</h2>
+        <p class="muted" style="margin-top:.5rem">Le Complexe Scolaire BETHEL / ILUBA est né de la volonté d'offrir une éducation de qualité à Bukavu. Nous proposons un encadrement spirituel et intellectuel, des enseignants qualifiés, et des programmes modernes adaptés aux réalités africaines.</p>
+
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1rem">
+          <div>
+            <h3>Valeurs</h3>
+            <ul class="small">
+              <li>Respect</li>
+              <li>Intégrité</li>
+              <li>Excellence</li>
+              <li>Service</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Equipe pédagogique</h3>
+            <p class="small">Nos enseignants sont diplômés et engagés dans la réussite personnelle et académique de chaque élève.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programmes">
+      <h2>Nos programmes</h2>
+      <p class="muted" style="margin-top:.4rem">Des parcours structurés pour chaque âge — focus sur les compétences fondamentales et le développement personnel.</p>
+
+      <div class="programs" style="margin-top:1rem">
+        <div class="card program-item">
+          <div class="icon">M</div>
+          <div>
+            <h3>Maternelle</h3>
+            <p class="small">Jeux pédagogiques, éveil linguistique, préparation à l'école primaire.</p>
+          </div>
+        </div>
+
+        <div class="card program-item">
+          <div class="icon">P</div>
+          <div>
+            <h3>Primaire</h3>
+            <p class="small">Lecture, mathématiques, sciences, et activités artistiques.</p>
+          </div>
+        </div>
+    </section>
+
+    <section id="admissions">
+      <h2>Admissions & Procédure</h2>
+      <div style="display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1rem">
+        <div class="card">
+          <h3>Comment s'inscrire</h3>
+          <ol class="small">
+            <li>Remplir le formulaire en ligne ci‑dessous ou venir au bureau d'admission.</li>
+            <li>Fournir acte de naissance et 2 photos d'identité.</li>
+            <li>Participer à une évaluation (selon niveau).</li>
+            <li>Finaliser l'inscription et paiement des frais administratifs.</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3>Formulaire d'intérêt</h3>
+          <form id="contactForm" onsubmit="handleForm(event)">
+            <div style="display:grid;gap:.6rem">
+              <label>Nom complet</label>
+              <input type="text" id="name" required placeholder="Ex: Jean Iluba">
+
+              <label>Enfant (nom + âge)</label>
+              <input type="text" id="child" required placeholder="Ex: Marie Iluba, 6 ans">
+
+              <label>Téléphone</label>
+              <input type="tel" id="phone" required placeholder="+243 9X XXX XXXX">
+
+              <label>Email</label>
+              <input type="email" id="email" placeholder="parent@email.com">
+
+              <label>Message (optionnel)</label>
+              <textarea id="message" rows="4" placeholder="Questions, remarques..."></textarea>
+
+              <button type="submit" class="btn">Envoyer la demande</button>
+              <div id="formStatus" class="small muted"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section id="galerie">
+      <h2>Galerie</h2>
+      <p class="muted" style="margin-top:.4rem">Quelques images de nos classes et activités.</p>
+      <div class="gallery" style="margin-top:1rem">
+        <img src="C:\Users\wisob\Desktop\complexe scolaire Bethel ILUBA\SiteWeb\Photos\IMG_1383.JPG" alt="Maternelle">
+        <img src="C:\Users\wisob\Desktop\complexe scolaire Bethel ILUBA\SiteWeb\Photos\IMG_1368.JPG" alt="activité sportive">
+        <img src="C:\Users\wisob\Desktop\complexe scolaire Bethel ILUBA\SiteWeb\Photos\IMG_1360.JPG" alt="atelier">
+        <img src="C:\Users\wisob\Desktop\complexe scolaire Bethel ILUBA\SiteWeb\Photos\IMG_1362.JPG" alt="Maternelle">
+        <img src="C:\Users\wisob\Desktop\complexe scolaire Bethel ILUBA\SiteWeb\Photos\IMG_1372.JPG" alt="Maternelle">
+        <img src="C:\Users\wisob\Desktop\complexe scolaire Bethel ILUBA\SiteWeb\Photos\IMG_1379.JPG" alt="Maternelle">
+
+
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card">
+        <h2>Contactez-nous</h2>
+        <div style="display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1rem">
+          <div>
+            <p class="small"><strong>Adresse:</strong> RD Congo Bukavu — (Kadutu / Kasali / Route Limanga)</p>
+            <p class="small"><strong>Téléphone:</strong> +243 973 498 565 / +243 993 738 254</p>
+            <p class="small"><strong>Email:</strong> info@bethel-iluba.cd</p>
+            <p class="small"><strong>Heures:</strong> Lun-Ven 07:30 – 16:30</p>
+          </div>
+          <div>
+            <iframe title="map" width="100%" height="220" style="border:0;border-radius:8px" loading="lazy" src="https://www.google.com/maps/embed/v1/place?key=YOUR_GOOGLE_MAPS_API_KEY&q=Sud-Kivu"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem">
+      <div class="small">© <strong>Complexe Scolaire BETHEL / ILUBA</strong> — Tous droits réservés</div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        const id = this.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+
+    // Simple form handler — envoi via mailto si Formspree non configuré
+    function handleForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const child = document.getElementById('child').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const status = document.getElementById('formStatus');
+      // Par défaut on propose le mailto; l'utilisateur peut remplacer par Formspree ou un webhook.
+      const subject = encodeURIComponent('Demande d\'inscription - ' + name);
+      const body = encodeURIComponent(`Nom: ${name}\nEnfant: ${child}\nTéléphone: ${phone}\nEmail: ${email}\nMessage: ${message}`);
+      window.location.href = `mailto:info@bethel-iluba.cd?subject=${subject}&body=${body}`;
+      status.textContent = 'Votre client mail va s\'ouvrir pour envoyer la demande. Vous pouvez aussi configurer Formspree pour récupérer les envois en ligne.';
+    }
+  </script>
+</body>
+</html>
